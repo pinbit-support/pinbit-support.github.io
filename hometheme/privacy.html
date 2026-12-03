@@ -36,6 +36,7 @@
 <h2>Permissions, each asked only when a widget needs it</h2>
 <p><strong>Photos:</strong> you choose photos with the phone's own photo picker; SoWidget sees only the ones you pick and keeps a copy for the widget. Saving a wallpaper asks to <em>add</em> to your photo library; it can't read your library.</p>
 <p><strong>Calendar (Agenda widgets):</strong> reads your upcoming events to show them on the widget. Events are read on your phone, never changed, and never sent anywhere.</p>
+<p><strong>Reminders (to-do widgets set to Apple Reminders):</strong> reads the list you pick to show it on the widget. Ticking a task on the widget marks that reminder done (or not done) in Reminders; nothing else is changed. Reminders are read on your phone and never sent anywhere.</p>
 <p><strong>Apple Health (Steps widgets):</strong> reads today's and recent step counts to show them on the widget. SoWidget only reads steps: it never writes to Health, never sends Health data off your phone, never stores it in iCloud, and never uses it for advertising or anything other than your widget.</p>
 <p><strong>Location (Weather and Sun widgets):</strong> approximate location, while the app or widget is in use. Sunrise and sunset are worked out on your phone. For the weather, see below.</p>
 <p>You can turn any of these off at any time in the phone's Settings. The widget then tells you it needs access, and everything else keeps working.</p>
@@ -48,12 +49,12 @@
 <p>To learn which parts of the app help people and where it goes wrong, SoWidget sends anonymous usage statistics:</p>
 <ul>
 <li>which screens are opened, and steps such as "a widget was saved", "a widget was put on the home screen", "a wallpaper was saved", "the Plus offer was shown" or "Plus was bought" (with the plan, its price and currency), using the app's own ids for the widget look, size or wallpaper</li>
-<li>whether you allowed Calendar, Location or Health when asked (never the data itself)</li>
+<li>whether you allowed Calendar, Reminders, Location or Health when asked (never the data itself)</li>
 <li>crashes and errors: their kind and where in the app's code they happened, never what was on screen</li>
 <li>the app's version, your phone's model and iOS version, the App Store's country, and whether you have Plus</li>
 <li>a random code made when the app is first opened, so one phone's visits can be counted together. It isn't your phone's advertising identifier, your Apple ID or any account, a reinstall makes a new one, and it's never linked to you</li>
 </ul>
-<p><strong>Never sent:</strong> anything you type or store — widget names, notes, checklists, countdown dates, photos, calendar events, step counts, cities or locations.</p>
+<p><strong>Never sent:</strong> anything you type or store — widget names, notes, checklists, reminders, countdown dates, photos, calendar events, step counts, cities or locations.</p>
 <p>The statistics go to <strong>PostHog</strong>, which stores them for us on servers in the European Union. No location is looked up from your connection, PostHog keeps no profile of you, they are never used for ads or to track you across other apps, and they are never sold.</p>
 
 <h2>Purchases</h2>

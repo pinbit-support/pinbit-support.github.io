@@ -52,4 +52,39 @@ reset.addEventListener('click', () => {
   showPhoto(null)
   picker.focus()
 })
+
+const eventDate = document.querySelector('#event-date')
+if (eventDate && eventDate.type === 'date') {
+  const title = document.querySelector('#event-title')
+  const caption = preview.querySelector('em')
+  const date = preview.querySelector('span')
+  const count = preview.querySelector('strong')
+  const unit = count.querySelector('small')
+  const locale = document.documentElement.lang
+  const formatter = new Intl.DateTimeFormat(locale, {timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric'})
+  const day = 86400000
+
+  // Date inputs use UTC midnight. Compare local calendar dates so daylight saving doesn't change the count.
+  function today() {
+    const now = new Date()
+    return Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())
+  }
+
+  function updateDate() {
+    const target = eventDate.valueAsNumber
+    const valid = Number.isFinite(target) && eventDate.validity.valid
+    const days = valid ? Math.max(0, (target - today()) / day) : 0
+    date.textContent = valid ? formatter.format(target) : '—'
+    count.firstChild.textContent = valid ? String(days) : '—'
+    count.classList.toggle('long', days >= 1000)
+    if (locale === 'en') unit.textContent = days === 1 ? ' day' : ' days'
+  }
+
+  title.addEventListener('input', () => { caption.textContent = title.value.trim() || title.placeholder })
+  eventDate.valueAsNumber = today() + 12 * day
+  eventDate.addEventListener('input', updateDate)
+  document.addEventListener('visibilitychange', updateDate)
+  updateDate()
+  eventDate.closest('.event').hidden = false
+}
 document.querySelector('.controls').hidden = false

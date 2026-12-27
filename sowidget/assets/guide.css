@@ -118,11 +118,18 @@ details p { margin: 0 18px 24px 0 }
 }
 .trip::before { display: none }
 .trip img { width: 34%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 8% }
-.trip-copy { display: grid; font-size: 5cqw; line-height: 1.13; gap: 1cqw }
+.trip-copy { display: grid; grid-template-columns: minmax(0, 1fr); width: 57%; font-size: 5cqw; line-height: 1.13; gap: 1cqw }
+.trip-copy em, .trip-copy span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
 .trip-copy em { color: var(--cherry); font: italic 8.4cqw Georgia, serif }
 .trip-copy span { color: var(--muted); font-weight: 600 }
 .trip-copy strong { font: 20cqw/1 var(--display); font-weight: 800; margin-top: 3cqw; letter-spacing: -.04em }
 .trip-copy small { font-size: 7.5cqw; letter-spacing: 0 }
+.trip-copy strong.long { font-size: 9cqw; line-height: 2.22 }
+.event { display: grid; grid-template-columns: minmax(0, 1fr) minmax(152px, 1fr); gap: 12px; text-align: left; margin: 0 auto; max-width: 400px }
+.event label { font-size: .82rem; font-weight: 600; min-width: 0 }
+.event input { display: block; width: 100%; min-width: 0; height: 44px; margin-top: 4px; padding: 0 10px; font: 400 16px/1.2 -apple-system, sans-serif; background: #fff; border: 1px solid #94b9b4; border-radius: 12px }
+.event input[type="text"] { cursor: text }
+.event input::placeholder { color: var(--muted); opacity: 1 }
 footer { border-top: 1px solid var(--line); min-height: 86px; font-size: .83rem; flex-wrap: wrap; justify-content: flex-start; color: var(--muted) }
 footer span { margin-right: auto; font: 800 1.1rem/1 var(--display); color: var(--ink) }
 @media (max-width: 930px) {
@@ -166,5 +173,5 @@ footer span { margin-right: auto; font: 800 1.1rem/1 var(--display); color: var(
   nav { gap: 10px; font-size: .71rem }
   .choices button { font-size: .77rem; padding-inline: 9px }
   .fine { font-size: .76rem }
-  .store { font-size: .88rem }
+  .store { font-size: .88rem; padding-inline: 12px; gap: 6px }
 }

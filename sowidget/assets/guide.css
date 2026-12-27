@@ -1,0 +1,170 @@
+@font-face {
+  font-family: Figtree;
+  src: url("Figtree-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+:root {
+  --ink: #40252c;
+  --pink: #fff2ee;
+  --cherry: #b02a42;
+  --line: #ead4d3;
+  --muted: #70545b;
+  --display: Figtree, "Hiragino Sans", "Apple SD Gothic Neo", system-ui, sans-serif;
+  color: var(--ink);
+  background: #fffdfb;
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p, ol { margin: 0 }
+body { background: linear-gradient(var(--pink) 0 110px, transparent 110px) }
+:lang(ko) { word-break: keep-all }
+:lang(ja) { line-break: strict } h1 span, h2 span { display: inline-block }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px }
+button, input { color: inherit; font: inherit; cursor: pointer }
+button { border: 0; padding: 0; background: none }
+a:hover, summary:hover { color: var(--cherry) }
+:focus-visible, .choose label:focus-within { outline: 3px solid #4051bd; outline-offset: 5px }
+[hidden] { display: none !important }
+header, footer, .guide, .help { width: min(1090px, 88%); margin: auto }
+header, nav, footer, .logo, .actions, .store, .choices, .choices button, .choose, .choose label { display: flex; align-items: center }
+header, footer { justify-content: space-between; gap: 16px; min-height: 90px }
+.logo { font: 800 27px/1 var(--display); gap: 10px; text-decoration: none; letter-spacing: -.04em }
+.logo img { border-radius: 23% }
+nav { gap: clamp(16px, 2.2vw, 34px); font-size: .82rem }
+nav a { text-decoration: none; padding: 10px 0 }
+nav [aria-current] { color: var(--cherry); font-weight: 700; text-decoration: underline; text-underline-offset: 6px }
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 3vw;
+  padding: clamp(40px, 4.1vw, 76px) max(6%, (100% - 1090px)/2) clamp(48px, 5.8vw, 92px);
+  background: var(--pink);
+}
+h1, h2, h3 { font-family: var(--display); font-weight: 800; text-wrap: balance }
+h1 { align-self: end; font-size: clamp(2.6rem, 5.25vw, 4.6rem); line-height: 1.035; letter-spacing: -.031em; hyphens: none }
+h1:lang(ko), h1:lang(ja) { font-size: clamp(2.6rem, 4.45vw, 3.8rem); line-height: 1.23; letter-spacing: -.04em }
+.intro { margin-top: 23px; align-self: start }
+.intro > p:first-child { font-size: clamp(1.08rem, 1.52vw, 1.26rem); max-width: 40ch; color: #63424b; text-wrap: pretty }
+.actions { gap: 16px 24px; margin: 30px 0 13px; flex-wrap: wrap }
+.store { display: inline-flex; justify-content: center; gap: 16px; font-size: 1rem; font-weight: 700; text-decoration: none; background: var(--cherry); color: white; padding: 16px 23px; border-radius: 40px; line-height: 1.4 }
+.store:hover { background: #912136; color: white }
+.store svg { flex: none }
+.jump { font-weight: 600; font-size: .94rem }
+.fine { color: var(--muted); font-size: .82rem; text-wrap: balance }
+.demo { grid-column: 2; grid-row: 1/3; align-self: center; text-align: center; min-width: 0 }
+.art { margin: 10px auto 36px; width: min(71%, 335px); position: relative; isolation: isolate }
+.tile, .art::before { border-radius: 23%; aspect-ratio: 1 }
+.art::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; transform: rotate(-9deg);
+  background-color: #ffc1c6;
+  background-image: linear-gradient(90deg, #fff6 50%, transparent 50%), linear-gradient(#fff6 50%, transparent 50%);
+  background-size: 12% 12%;
+  box-shadow: 0 16px 28px -16px #9b4a6055, inset 0 0 0 1px #eaacb154;
+}
+.tile {
+  padding: 5%; display: grid; grid-template: minmax(0,1fr) / minmax(0,1fr); place-items: center;
+  background: #fff0c7; transform: rotate(5deg); box-shadow: inset 0 0 0 2px #fff9, 0 9px 16px -5px #75243032;
+}
+.tile img, .tile::before { grid-area: 1/1; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 1 }
+.tile::before { content: ""; background: #ba3d50 }
+.tile img { width: 94%; height: 94% }
+/* Same heart contour as SoWidget’s shapePoints in Saved.swift. */
+[data-frame="heart"] .tile > img, [data-frame="heart"] .tile::before { clip-path: polygon(50.00% 30.35%, 50.03% 29.89%, 50.25% 28.56%, 50.81% 26.49%, 51.88% 23.84%, 53.55% 20.87%, 55.88% 17.83%, 58.87% 15.00%, 62.48% 12.62%, 66.62% 10.93%, 71.13% 10.08%, 75.83% 10.17%, 80.53% 11.24%, 84.99% 13.26%, 89.00% 16.14%, 92.36% 19.74%, 94.89% 23.91%, 96.47% 28.48%, 97.00% 33.28%, 96.47% 38.18%, 94.89% 43.06%, 92.36% 47.83%, 89.00% 52.45%, 84.99% 56.91%, 80.53% 61.20%, 75.83% 65.35%, 71.13% 69.37%, 66.62% 73.27%, 62.48% 77.04%, 58.87% 80.63%, 55.88% 84.00%, 53.55% 87.08%, 51.88% 89.77%, 50.81% 91.98%, 50.25% 93.63%, 50.03% 94.65%, 50.00% 95.00%, 49.97% 94.65%, 49.75% 93.63%, 49.19% 91.98%, 48.12% 89.77%, 46.45% 87.08%, 44.13% 84.00%, 41.13% 80.63%, 37.52% 77.04%, 33.38% 73.27%, 28.87% 69.37%, 24.17% 65.35%, 19.47% 61.20%, 15.01% 56.91%, 11.00% 52.45%, 7.64% 47.83%, 5.11% 43.06%, 3.53% 38.18%, 3.00% 33.28%, 3.53% 28.48%, 5.11% 23.91%, 7.64% 19.74%, 11.00% 16.14%, 15.01% 13.26%, 19.47% 11.24%, 24.17% 10.17%, 28.87% 10.08%, 33.38% 10.93%, 37.52% 12.62%, 41.13% 15.00%, 44.13% 17.83%, 46.45% 20.87%, 48.12% 23.84%, 49.19% 26.49%, 49.75% 28.56%, 49.97% 29.89%) }
+[data-frame="circle"] .tile > img, [data-frame="circle"] .tile::before { border-radius: 50% }
+[data-frame="circle"] .tile::before { width: 98%; height: 98% }
+[data-frame="arch"] .tile > img, [data-frame="arch"] .tile::before { border-radius: 50% 50% 0 0 / 46% 46% 0 0 }
+.spark { position: absolute; width: 20%; left: 97%; top: -8%; color: var(--cherry); transform: rotate(9deg) }
+.choices, .choose { justify-content: center; gap: 6px }
+.choices button { font-size: .89rem; gap: 7px; border: 1px solid #dabbb9; border-radius: 30px; padding: 9px 15px; min-height: 44px }
+.choices button[aria-pressed=true] { background: var(--ink); color: white; border-color: var(--ink) }
+.choices button[aria-pressed=true] svg { fill: currentColor }
+.choices button:hover { border-color: var(--ink) }
+.choose { gap: 18px; flex-wrap: wrap; margin-top: 8px; font-weight: 600; font-size: .92rem; color: var(--cherry) }
+.choose label, .choose button { min-height: 44px; gap: 7px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer }
+.choose label { position: relative }
+.choose input { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100% }
+.choose button { color: var(--muted) }
+.demo .fine { min-height: 1.6em; font-size: .78rem }
+.guide, .help { display: grid; grid-template-columns: 36% 1fr; gap: 8%; padding: clamp(60px, 6vw, 100px) 0 }
+h2 { font-size: clamp(2rem, 3.3vw, 3rem); line-height: 1.08; letter-spacing: -.031em }
+h2:lang(ko), h2:lang(ja) { line-height: 1.3 }
+ol { padding: 0; list-style: none; counter-reset: steps }
+li { counter-increment: steps; position: relative; padding-left: 62px; margin-bottom: 38px }
+li:last-child { margin-bottom: 0 }
+li::before { content: counter(steps); position: absolute; top: -2px; left: 0; font: 800 1.22rem/1 var(--display); width: 43px; aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; background: var(--pink); color: var(--cherry) }
+h3 { font-size: 1.3rem; line-height: 1.3; letter-spacing: -.02em }
+li p, details p { color: var(--muted); margin-top: 7px; max-width: 60ch }
+b { color: var(--ink); font-weight: 600 }
+.help { border-top: 1px solid var(--line); padding-bottom: 36px }
+details { border-bottom: 1px solid var(--line) }
+summary { display: flex; gap: 18px; align-items: center; justify-content: space-between; font-weight: 650; cursor: pointer; padding: 18px 0 }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; color: var(--cherry); font-size: 24px; line-height: 1 }
+details[open] summary::after { content: "−" }
+details p { margin: 0 18px 24px 0 }
+.download { text-align: center; padding: 36px 4% 64px }
+.download p { margin-top: 12px }
+.related { text-align: center; padding: 12px 6% 24px; text-wrap: balance }
+.countdown { --ink: #173838; --pink: #e4f6f3; --line: #d0e1df; --muted: #435f60 }
+.countdown .intro > p:first-child { color: var(--muted) }
+.countdown .hero { padding-block: clamp(56px, 8vw, 114px) }
+.art.trip {
+  display: flex; text-align: left; align-items: center; width: 97%; gap: 9%; padding: 6%;
+  container-type: inline-size; transform: rotate(3deg); margin: 10px auto 30px;
+  background: #fffaf1; box-shadow: inset 0 0 0 2px #fff, 0 12px 36px -10px #13535047;
+  border-radius: 12% / 23%;
+}
+.trip::before { display: none }
+.trip img { width: 34%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 8% }
+.trip-copy { display: grid; font-size: 5cqw; line-height: 1.13; gap: 1cqw }
+.trip-copy em { color: var(--cherry); font: italic 8.4cqw Georgia, serif }
+.trip-copy span { color: var(--muted); font-weight: 600 }
+.trip-copy strong { font: 20cqw/1 var(--display); font-weight: 800; margin-top: 3cqw; letter-spacing: -.04em }
+.trip-copy small { font-size: 7.5cqw; letter-spacing: 0 }
+footer { border-top: 1px solid var(--line); min-height: 86px; font-size: .83rem; flex-wrap: wrap; justify-content: flex-start; color: var(--muted) }
+footer span { margin-right: auto; font: 800 1.1rem/1 var(--display); color: var(--ink) }
+@media (max-width: 930px) {
+  .store { gap: 9px; padding: 14px 18px; font-size: .95rem }
+  .choices button { padding: 8px 10px; font-size: .82rem; gap: 5px }
+  .actions { gap: 14px }
+  .actions .jump { display: none }
+}
+@media (max-width: 730px) {
+  .countdown .hero { padding-block: 23px 40px }
+  .art.trip { max-width: 395px; margin-block: 40px 22px }
+  header { min-height: 70px }
+  .logo { font-size: 21px; gap: 7px }
+  .logo img { width: 31px; height: 31px }
+  nav { gap: 14px; font-size: .76rem }
+  .hero { display: flex; flex-direction: column; padding-top: 20px; padding-bottom: 40px; text-align: center }
+  h1 { font-size: clamp(2.02rem, 9.6vw, 3.2rem); line-height: 1.03; max-width: 15ch }
+  h1:lang(ko), h1:lang(ja) { font-size: clamp(1.68rem, 7.35vw, 2.6rem); max-width: 11em }
+  .intro, h1, .demo { align-self: center }
+  .intro { margin-top: 21px }
+  .demo { width: 100% }
+  .art { width: min(50vw, 225px); margin: 29px auto 24px }
+  .controls .choose { margin: 3px 0 0; gap: 12px }
+  .intro > p:first-child { font-size: 1rem; max-width: 38ch; margin-inline: auto }
+  .actions { justify-content: center; margin: 16px 0 9px }
+  .guide, .help { display: block; padding: 42px 0 }
+  .guide h2 { margin-bottom: 32px }
+  .help h2 { margin-bottom: 15px }
+  li { padding-left: 46px; margin-bottom: 26px }
+  li::before { width: 33px; top: 0; font-size: 1.06rem }
+  h2 { font-size: 1.9rem }
+  h3 { font-size: 1.14rem }
+  li p, summary, details p { font-size: .95rem }
+  .download { padding-top: 3px; padding-bottom: 42px }
+  footer { justify-content: center; min-height: 0; padding: 26px 0; font-size: .75rem; gap: 10px 16px }
+  footer span { width: 100%; text-align: center; margin-bottom: 6px }
+}
+@media (max-width: 385px) {
+  header { gap: 4px }
+  .logo { font-size: 18px }
+  nav { gap: 10px; font-size: .71rem }
+  .choices button { font-size: .77rem; padding-inline: 9px }
+  .fine { font-size: .76rem }
+  .store { font-size: .88rem }
+}

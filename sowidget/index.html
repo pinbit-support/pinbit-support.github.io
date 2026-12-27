@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff2ee">
+  <title>How to make a heart-shaped photo widget on iPhone | SoWidget</title>
+  <meta name="description" content="Put one favorite photo on your iPhone Home Screen. Preview a heart, circle or arch, then follow the steps to add it with SoWidget for free.">
+  <link rel="canonical" href="https://pinbit-support.github.io/sowidget/">
+  <link rel="alternate" hreflang="en" href="https://pinbit-support.github.io/sowidget/">
+  <link rel="alternate" hreflang="ja" href="https://pinbit-support.github.io/sowidget/ja/">
+  <link rel="alternate" hreflang="ko" href="https://pinbit-support.github.io/sowidget/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://pinbit-support.github.io/sowidget/">
+  <meta name="apple-itunes-app" content="app-id=6842071863">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SoWidget">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="How to make a heart-shaped photo widget on iPhone | SoWidget">
+  <meta property="og:description" content="Put one favorite photo on your iPhone Home Screen. Preview a heart, circle or arch, then follow the steps to add it with SoWidget for free.">
+  <meta property="og:url" content="https://pinbit-support.github.io/sowidget/">
+  <meta property="og:image" content="https://pinbit-support.github.io/sowidget/assets/og-en-heart.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A cat asleep in a heart-shaped SoWidget photo frame">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/guide.css">
+  <script defer src="assets/preview.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to make a heart-shaped photo widget on iPhone",
+    "description": "Put one favorite photo on your iPhone Home Screen. Preview a heart, circle or arch, then follow the steps to add it with SoWidget for free.",
+    "url": "https://pinbit-support.github.io/sowidget/",
+    "inLanguage": "en",
+    "image": "https://pinbit-support.github.io/sowidget/assets/og-en-heart.jpg",
+    "author": {
+      "@type": "Organization",
+      "name": "Pinbit",
+      "url": "https://pinbit-support.github.io/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="https://apps.apple.com/app/apple-store/id6842071863?pt=129556922&amp;ct=sowidget_web&amp;mt=8"><img width="39" height="39" src="assets/icon.png" alt="">SoWidget</a>
+    <nav aria-label="Language">
+      <a href="./" lang="en" hreflang="en" aria-current="page">English</a>
+      <a href="ja/" lang="ja" hreflang="ja">日本語</a>
+      <a href="ko/" lang="ko" hreflang="ko">한국어</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <h1 id="headline">A heart-shaped photo widget</h1>
+      <div class="demo" role="group" aria-label="Photo preview">
+        <div class="art" data-frame="heart">
+          <div class="tile">
+            <img id="sample" width="760" height="760" src="assets/photo-cat.webp" alt="An orange cat asleep in the sun on a pink chair" fetchpriority="high">
+          </div>
+          <svg class="spark" viewBox="0 0 80 75" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" aria-hidden="true">
+            <path d="M8 42 Q11 31 8 13 M28 46 Q39 25 52 19 M41 64 Q52 56 71 56"/>
+          </svg>
+        </div>
+        <div class="controls" hidden>
+          <div class="choices">
+            <button type="button" data-shape="heart" aria-pressed="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21C10 19 2 14 2 8a5.4 5.4 0 0 1 10-2.5A5.4 5.4 0 0 1 22 8c0 6-8 11-10 13Z"/></svg>Heart</button>
+            <button type="button" data-shape="circle" aria-pressed="false"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/></svg>Circle</button>
+            <button type="button" data-shape="arch" aria-pressed="false"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V11a8 8 0 0 1 16 0v10Z"/></svg>Arch</button>
+          </div>
+          <div class="choose">
+            <label><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="1.5"/><path d="m3 18 6-5 3 2 5-5 4 4"/></svg>Try your photo<input id="pick" type="file" aria-label="Try your photo" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" aria-describedby="note"></label>
+            <button type="button" id="reset" hidden>Reset photo</button>
+          </div>
+          <p class="fine" id="note" role="status" data-error="This browser couldn’t open that photo. Try a JPEG or PNG." data-photo="Your selected photo">Preview only. Your photo stays in this browser.</p>
+        </div>
+      </div>
+      <div class="intro">
+        <p>Keep one favorite photo on your iPhone Home Screen, even as your library grows.</p>
+        <div class="actions"><a class="store" href="https://apps.apple.com/app/apple-store/id6842071863?pt=129556922&amp;ct=sowidget_web&amp;mt=8">Get SoWidget on the App Store<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a><a class="jump" href="#guide">How to add it</a></div>
+        <p class="fine">Single-photo frames are free. No account or ads.</p>
+      </div>
+    </section>
+    <section class="guide" id="guide">
+      <h2>How to add your photo widget</h2>
+      <ol>
+        <li><h3>Pick a free design</h3><p>In SoWidget, search for <b>Photo</b> in <b>Widgets</b>. Choose the result labeled <b>Cherry milk · Small</b>. Skip designs marked <b>Plus</b>.</p></li>
+        <li><h3>Choose the heart</h3><p>In <b>Layout</b>, look under <b>Small</b> and pick <b>Heart photo</b>. You can also choose a circle or an arch.</p></li>
+        <li><h3>Add your picture</h3><p>In <b>Photos</b>, tap <b>Change</b> and choose a photo from your iPhone. To adjust the picture, tap <b>Crop</b>, then <b>Done</b>. Tap the checkmark to save.</p></li>
+        <li><h3>Put it on your Home Screen</h3><p>Touch and hold an empty spot on your Home Screen. Tap <b>Edit</b>, then <b>Add Widget</b>. Search for SoWidget, choose <b>Small</b> and tap <b>Add Widget</b>. Tap <b>Widget</b> and choose the one you saved.</p></li>
+      </ol>
+    </section>
+    <section class="help">
+      <h2>Photo widget questions</h2>
+      <div><details><summary>What if the wrong picture appears?</summary><p>Touch and hold the widget. Tap <b>Edit Widget</b>, then <b>Widget</b> and choose your saved design. If it’s missing, check that you added the same size you saved.</p></details>
+      <details><summary>Can I keep one photo in place for free?</summary><p>Yes. Start with a design without the Plus label. Single-photo frames, including the heart, are free. SoWidget Plus includes collages, stacks, shuffle and extra styles.</p></details>
+      <details><summary>Does the preview transfer to my iPhone?</summary><p>The preview stays in this tab. Choose the photo again in SoWidget to save your widget. The app keeps your photos on your iPhone.</p></details></div>
+    </section>
+    <p class="related">Planning a trip? <a href="photo-countdown/">Add a photo countdown widget</a>.</p>
+    <div class="download"><a class="store" href="https://apps.apple.com/app/apple-store/id6842071863?pt=129556922&amp;ct=sowidget_web&amp;mt=8">Get SoWidget on the App Store<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a><p class="fine">For iPhone with iOS 18 or later</p></div>
+  </main>
+  <footer>
+    <span>SoWidget</span>
+    <a href="https://pinbit-support.github.io/hometheme/privacy.html">Privacy</a>
+    <a href="https://pinbit-support.github.io/hometheme/terms.html">Terms</a>
+    <a href="mailto:pinbit.support@gmail.com">Support</a>
+  </footer>
+</body>
+</html>

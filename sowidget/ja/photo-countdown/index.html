@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e4f6f3">
+  <title>iPhoneで写真付きカウントダウンウィジェットを作る方法 | SoWidget</title>
+  <meta name="description" content="推しのライブや旅行まであと何日？ iPhoneのホーム画面に、好きな写真と残り日数を並べて表示する手順を紹介します。写真を選ぶには、SoWidgetで「中」か「大」のレイアウトを使います。">
+  <link rel="canonical" href="https://pinbit-support.github.io/sowidget/ja/photo-countdown/">
+  <link rel="alternate" hreflang="en" href="https://pinbit-support.github.io/sowidget/photo-countdown/">
+  <link rel="alternate" hreflang="ja" href="https://pinbit-support.github.io/sowidget/ja/photo-countdown/">
+  <link rel="alternate" hreflang="ko" href="https://pinbit-support.github.io/sowidget/ko/photo-countdown/">
+  <link rel="alternate" hreflang="x-default" href="https://pinbit-support.github.io/sowidget/photo-countdown/">
+  <meta name="apple-itunes-app" content="app-id=6842071863">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SoWidget">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="iPhoneで写真付きカウントダウンウィジェットを作る方法 | SoWidget">
+  <meta property="og:description" content="推しのライブや旅行まであと何日？ iPhoneのホーム画面に、好きな写真と残り日数を並べて表示する手順を紹介します。写真を選ぶには、SoWidgetで「中」か「大」のレイアウトを使います。">
+  <meta property="og:url" content="https://pinbit-support.github.io/sowidget/ja/photo-countdown/">
+  <meta property="og:image" content="https://pinbit-support.github.io/sowidget/assets/og-ja-countdown.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="赤いボートの写真と残り日数を並べたカウントダウンウィジェット">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/icon.png">
+  <link rel="stylesheet" href="../../assets/guide.css">
+  <script defer src="../../assets/preview.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "iPhoneで写真付きカウントダウンウィジェットを作る方法",
+    "description": "推しのライブや旅行まであと何日？ iPhoneのホーム画面に、好きな写真と残り日数を並べて表示する手順を紹介します。写真を選ぶには、SoWidgetで「中」か「大」のレイアウトを使います。",
+    "url": "https://pinbit-support.github.io/sowidget/ja/photo-countdown/",
+    "inLanguage": "ja",
+    "image": "https://pinbit-support.github.io/sowidget/assets/og-ja-countdown.jpg",
+    "author": {
+      "@type": "Organization",
+      "name": "Pinbit",
+      "url": "https://pinbit-support.github.io/"
+    }
+  }
+  </script>
+</head>
+<body class="countdown">
+  <header>
+    <a class="logo" href="https://apps.apple.com/app/apple-store/id6842071863?pt=129556922&amp;ct=sowidget_web&amp;mt=8"><img width="39" height="39" src="../../assets/icon.png" alt="">SoWidget</a>
+    <nav aria-label="言語">
+      <a href="../../photo-countdown/" lang="en" hreflang="en">English</a>
+      <a href="../../ja/photo-countdown/" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+      <a href="../../ko/photo-countdown/" lang="ko" hreflang="ko">한국어</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <h1 id="headline"><span>写真で作る</span><span>カウントダウン</span></h1>
+      <div class="demo" role="group" aria-label="写真付きカウントダウンウィジェットの表示例">
+        <div class="art trip">
+          <img id="sample" width="760" height="507" src="../../assets/photo-boat.webp" alt="透明な海に浮かぶ赤いボート" fetchpriority="high">
+          <div class="trip-copy">
+            <em>沖縄旅行</em>
+            <span>7月16日（金）</span>
+            <strong>12<small>日</small></strong>
+          </div>
+        </div>
+        <div class="controls" hidden>
+          <div class="choose">
+            <label><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="1.5"/><path d="m3 18 6-5 3 2 5-5 4 4"/></svg>自分の写真で試す<input id="pick" type="file" aria-label="自分の写真で試す" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" aria-describedby="note"></label>
+            <button type="button" id="reset" hidden>元の写真に戻す</button>
+          </div>
+          <p class="fine" id="note" role="status" data-error="写真を開けませんでした。JPEGかPNGの画像をお試しください。" data-photo="選択した写真">日付と日数はサンプルです。写真はブラウザの外に送信されません。</p>
+        </div>
+      </div>
+      <div class="intro">
+        <p>次のライブまであと何日？ 推しの写真と一緒に、残り日数をiPhoneのホーム画面に表示できます。</p>
+        <div class="actions"><a class="store" href="https://apps.apple.com/app/apple-store/id6842071863?pt=129556922&amp;ct=sowidget_web&amp;mt=8">App StoreでSoWidgetを入手<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a><a class="jump" href="#guide">設定方法を見る</a></div>
+        <p class="fine">検索結果で「Plus」の表示がないデザインは無料で使えます。</p>
+      </div>
+    </section>
+    <section class="guide" id="guide">
+      <h2><span>ホーム画面に</span><span>追加する手順</span></h2>
+      <ol>
+        <li><h3>「中」のレイアウトを選ぶ</h3><p>SoWidgetの「ウィジェット」で「カウントダウン」と検索し、「ブルーアワー · 中」と書かれた「フォトカウントダウン」を開きます。「レイアウト」の「中」から<b>「フォトカウントダウン」</b>を選びます。</p></li>
+        <li><h3>予定の日付を決める</h3><p>「イベント」タブで「タイトル」に「夏のライブ」などと入力し、「日付」を設定します。「数え方」は「日数」「寝る回数」「週数」から選べます。</p></li>
+        <li><h3>写真を入れる</h3><p>同じ「イベント」タブで、写真の横の<b>「変更」</b>をタップします。iPhoneから写真を選びます。必要なら「切り取り」で位置を調整し、「完了」をタップします。最後にチェックマークをタップして保存します。</p></li>
+        <li><h3>ホーム画面に追加する</h3><p>ホーム画面の何もないところを長押しし、「編集」から「ウィジェットを追加」をタップします。SoWidgetを検索して「中」を選び、「ウィジェットを追加」をタップします。「ウィジェット」をタップし、保存したものを選びます。</p></li>
+      </ol>
+    </section>
+    <section class="help">
+      <h2>よくある質問</h2>
+      <div>
+        <details><summary>写真を変更するボタンが見つからないときは？</summary><p>「小」には写真が入りません。「レイアウト」で「中」か「大」の「フォトカウントダウン」を選んでから「イベント」に戻ると、写真の横に「変更」が表示されます。</p></details>
+        <details><summary>横長の写真を大きく見せるには？</summary><p>「大」を選ぶと、上半分に写真が横いっぱいに表示されます。「中」では、日数の左に小さな写真が入ります。</p></details>
+        <details><summary>保存したウィジェットが一覧にないときは？</summary><p>保存したサイズと同じサイズのSoWidgetを追加してください。別の予定が表示されたら、ウィジェットを長押しして「ウィジェットを編集」をタップし、「ウィジェット」から選び直します。</p></details>
+        <details><summary>ライブまであと5日なのに「0週間」と出るのはなぜ？</summary><p>「週数」では、7日に満たない分は切り捨てられます。「イベント」の「数え方」を「日数」に変更して保存すると、残り5日と表示できます。</p></details>
+        <details><summary>ここで選んだ写真はアプリに引き継がれますか？</summary><p>プレビューはこのタブだけで表示されます。SoWidgetで同じ写真をもう一度選んでください。</p></details>
+      </div>
+    </section>
+    <p class="related">日付なしで写真を飾るなら、<a href="../">ハート形の写真ウィジェットの作り方</a>をご覧ください。</p>
+    <div class="download"><a class="store" href="https://apps.apple.com/app/apple-store/id6842071863?pt=129556922&amp;ct=sowidget_web&amp;mt=8">App StoreでSoWidgetを入手<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a><p class="fine">iOS 18以降のiPhoneに対応</p></div>
+  </main>
+  <footer>
+    <span>SoWidget</span>
+    <a href="https://pinbit-support.github.io/hometheme/privacy.html">プライバシー</a>
+    <a href="https://pinbit-support.github.io/hometheme/terms.html">利用規約</a>
+    <a href="mailto:pinbit.support@gmail.com">お問い合わせ</a>
+  </footer>
+</body>
+</html>

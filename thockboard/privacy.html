@@ -21,9 +21,9 @@
 <body><main>
 <p class="lang"><a href="privacy-ko.html" hreflang="ko" lang="ko">한국어</a></p>
 <h1>Thockboard — Privacy Policy</h1>
-<p><em>Last updated: 23 December 2026</em></p>
-<p>Thockboard is a keyboard for your iPhone that looks the way you design it and sounds and feels like a mechanical keyboard. It comes with an app where you build your boards. This policy explains what happens to your information when you use them.</p>
-<p><strong>The short version:</strong> what you type never leaves your iPhone. The keyboard itself never connects to the internet. The app sends anonymous usage counts so we can see what works and fix what doesn't. These are tied to a random code, never to your name, email or Apple ID. There are no accounts and no ads in Thockboard. From version 2.0, nothing goes to Meta and we don't track you across other apps or websites. Earlier versions told Meta about a few events to measure our ads (below); updating the app stops that.</p>
+<p><em>Last updated: 26 December 2026</em></p>
+<p>Thockboard is a keyboard for iPhone and Android. Its companion app lets you choose how your keys look, sound and feel. This policy explains what happens to your information when you use them.</p>
+<p><strong>The short version:</strong> Thockboard never sends what you type off your device. The keyboard itself never connects to the internet. The app sends anonymous usage counts so we can see what works and fix what doesn't. These are tied to a random code, never to your name, email, Apple ID or Google account. There are no accounts and no ads in Thockboard. From version 2.0, nothing goes to Meta and we don't track you across other apps or websites. Some earlier iPhone versions told Meta about a few events to measure our ads (below); updating the app stops that.</p>
 
 <h2>What stays on your iPhone</h2>
 <ul>
@@ -42,6 +42,17 @@
 </ul>
 <p>These counts never include what you typed: no letters, words, timings of individual keys, or which app you were typing in. Without Full Access the keyboard still types; it just has no sound or haptics and keeps no counts.</p>
 <p>On your iPhone, the app also uses which days you typed, whether you typed with Thockboard while setting it up or bought Pro, and how well the keyboard ran to choose a good moment to show Apple's request to rate Thockboard. Nothing more is sent for this.</p>
+
+<h2 id="android">On Android</h2>
+<ul>
+<li><strong>Typing and suggestions.</strong> When you enable a keyboard, Android warns that a keyboard could collect your typing. Thockboard never sends us what you type. To suggest and correct words, it can use your Android personal dictionary on the device. It doesn’t read your contacts. Learned words stay on your device and are excluded from Android backups and transfers to a new device.</li>
+<li><strong>Sounds and daily counts.</strong> Android has no Full Access switch. Once you select Thockboard, you can use sounds and haptics. The keyboard keeps the daily counts described above whenever you use it. Only the app connects to the internet.</li>
+<li><strong>App activity.</strong> The app sends PostHog the usage and error data described below, with a random install code, your device model, Android and app versions, and Pro status. This includes theme and switch choices, checkout and restore results, plan, price and currency. The app checks a settings file on our GitHub Pages site for updates. It doesn’t use Meta software or an advertising ID.</li>
+<li><strong>Purchases.</strong> Google Play handles payment. We never see your card details. RevenueCat uses the same random install code, your Google Play purchase token and purchase history to verify, unlock and restore Pro. You can manage subscriptions in Google Play. Uninstalling the app doesn’t cancel a subscription.</li>
+<li><strong>Purchase alerts.</strong> Google Play sends us purchase updates through Cloudflare. Our alert service processes the notification without saving its purchase token. The private Telegram alert identifies the app, store, event and product when available. It includes no purchase token, install code, contact or payment details. We keep an event history, including Google’s notification IDs, for up to 400 days. For the first seven days, we also use each ID to avoid duplicate alerts.</li>
+<li><strong>Reminders and support.</strong> If you allow notifications, the app can schedule a trial reminder on your device. It doesn’t ask for your photos or camera. A support email can include your app version and build, device model, Android version, device region and Pro plan. You can remove these details before sending.</li>
+<li><strong>Your choices.</strong> Uninstalling clears local data. For a copy of the app records linked to your install code, or to request deletion, email pinbit.support@gmail.com. The retention periods and contact details below apply to Android too.</li>
+</ul>
 
 <h2>Usage counts the app sends</h2>
 <p>When you use the app, it sends events such as "opened the app", "tried a theme", "saved a board", "saw the offer" or "started a free trial", together with:</p>

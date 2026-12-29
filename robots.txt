@@ -1,1 +1,2 @@
 Sitemap: https://pinbit-support.github.io/sowidget/sitemap.xml
+Sitemap: https://pinbit-support.github.io/dayphone/sitemap.xml

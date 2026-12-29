@@ -92,10 +92,13 @@
       <p>Dayphone can ask Google Play to show a review prompt. The local test build has no paid checkout, purchase verification or analytics.</p>
       <h3>Google Play</h3>
       <p>In releases with purchases, Google Play handles payments. Dayphone checks prices and ownership at startup and periodically on return. To verify or restore purchases, it sends the product ID and purchase token over HTTPS to Pinbit’s service on Cloudflare. The service checks with Google Play and limits repeat requests using a hash of the token. It stores no raw tokens or purchase history.</p>
+      <p>Google Play Billing can send Google technical details about connection errors and whether billing requests succeeded. This can happen when Dayphone starts, even if you leave optional analytics off.</p>
+      <p>Pinbit also receives purchase and refund notices from Google Play. A separate service on Cloudflare keeps an event record for up to 400 days, including the time, app, type of event, delivery ID and product ID when available. It sends Pinbit alerts through Telegram with the product ID for a sale or a general refund notice. These records and alerts leave out buyer names, email addresses, order IDs and purchase tokens.</p>
       <h3>Optional analytics</h3>
       <p>Where available, analytics is off by default. If you opt in during setup or in <strong>Settings → Privacy</strong>, Dayphone sends reports over HTTPS to PostHog’s EU service to help Pinbit improve the app and diagnose errors.</p>
       <p>Reports include a random installation ID, a separate event ID, time, region, Android and app versions, device family, build and store environment. Dayphone records which of its screens you visit, when you enter or leave, whether you finish or skip setup, and when you open an app from Dayphone. It counts the first successful launch once.</p>
       <p>We also receive offer views, checkout choices, error categories, memory pressure warnings, restores and verified purchases including item, price and currency. These reports leave out app names, app identifiers, search terms, personal content, location coordinates and purchase tokens.</p>
+      <p>Dayphone’s PostHog project has a two-year retention period for optional analytics events. PostHog deletes expired events in batches, so removal may take longer.</p>
       <p>Switching analytics off deletes the local ID and up to 500 queued reports. It cannot recall reports already sent.</p>
     </section>
     <section>

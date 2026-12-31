@@ -1,1 +1,367 @@
-{"experiments": []}
+{
+  "experiments": [],
+  "latest_version": "2.0.0",
+  "latest_build": 38,
+  "release_notes": {
+    "ar": [
+      "يمكنك الآن سماع أصوات المفاتيح فور فتح التطبيق.",
+      "غيّر السمة واحتفظ بالصوت الذي تحبه. يرشدك التطبيق إلى طريقة تشغيل لوحة المفاتيح في التطبيقات الأخرى.",
+      "يحل المعرض الجديد الذي يضم 31 سمة محل الكتالوج السابق ومحرر لوحة المفاتيح."
+    ],
+    "be": [
+      "Адразу пасля запуску дакраніцеся да пераключальніка, каб паслухаць яго гук.",
+      "Змяняйце тэму, не змяняючы гук. Падказкі дапамогуць уключыць клавіятуру ў іншых праграмах.",
+      "Новая галерэя з 31 тэмай замяняе ранейшы каталог і рэдактар клавіятуры."
+    ],
+    "bg": [
+      "Вече можете да чуете звука на всеки превключвател веднага щом отворите приложението.",
+      "Сменете темата и запазете любимия си звук. Следвайте указанията, за да използвате клавиатурата и в други приложения.",
+      "Новата галерия с 31 теми заменя предишния каталог и редактора на клавиатурата."
+    ],
+    "bn-BD": [
+      "এখন অ্যাপ খুলেই সুইচে ট্যাপ করে শব্দ শুনতে পারেন।",
+      "পছন্দের শব্দ রেখে থিম বদলান। অন্য অ্যাপে কিবোর্ড ব্যবহার করতে পর্দার নির্দেশনা অনুসরণ করুন।",
+      "আগের ক্যাটালগ ও কিবোর্ড সম্পাদনার টুলের জায়গায় এখন ৩১টি থিমের নতুন গ্যালারি রয়েছে।"
+    ],
+    "ca": [
+      "Escolta els interruptors tan bon punt obris l’app.",
+      "Canvia de tema sense perdre el so que t’agrada. La guia t’ajuda a activar el teclat en altres apps.",
+      "La nova galeria de 31 temes substitueix el catàleg i l’editor de teclats anteriors."
+    ],
+    "cs": [
+      "Zvuky spínačů si teď můžete poslechnout hned po otevření aplikace.",
+      "Změňte motiv a ponechte si oblíbený zvuk. Průvodce vám pomůže zapnout klávesnici i v jiných aplikacích.",
+      "Nová galerie s 31 motivy nahrazuje původní katalog a editor klávesnice."
+    ],
+    "cy": [
+      "Cyffyrddwch â switsh i glywed ei sain cyn gynted ag y byddwch yn agor yr ap.",
+      "Newidiwch y thema heb newid y sain. Dilynwch y canllaw i ddefnyddio’r bysellfwrdd mewn apiau eraill.",
+      "Mae’r oriel newydd o 31 thema yn cymryd lle’r hen gatalog a golygydd y bysellfwrdd."
+    ],
+    "da": [
+      "Nu kan du høre tastelydene, så snart du åbner appen.",
+      "Skift tema, og behold den lyd, du kan lide. Følg vejledningen for at bruge tastaturet i andre apps.",
+      "Det nye galleri med 31 temaer erstatter det tidligere katalog og tastaturværktøjet til redigering."
+    ],
+    "de": [
+      "Hör dir die Schalter direkt nach dem Öffnen der App an.",
+      "Wechsle das Design und behalte deinen Klang. Die Anleitung hilft dir, die Tastatur in anderen Apps zu verwenden.",
+      "Die neue Galerie mit 31 Designs ersetzt den bisherigen Katalog und den Tastatureditor."
+    ],
+    "el": [
+      "Ακούστε τους διακόπτες μόλις ανοίξετε την εφαρμογή.",
+      "Αλλάξτε θέμα χωρίς να αλλάξετε ήχο. Ο οδηγός σάς βοηθά να ενεργοποιήσετε το πληκτρολόγιο σε άλλες εφαρμογές.",
+      "Η νέα συλλογή με 31 θέματα αντικαθιστά τον προηγούμενο κατάλογο και το εργαλείο επεξεργασίας πληκτρολογίου."
+    ],
+    "en": [
+      "Open straight to Switches and hear each sound with a tap.",
+      "Try a new theme without changing your switch. When you’re ready to type in other apps, tap Enable keyboard for a guided setup.",
+      "The new gallery of 31 themes replaces the previous catalog and keyboard editor."
+    ],
+    "en-AU": [
+      "Open straight to Switches and hear each sound with a tap.",
+      "Try a new theme without changing your switch. When you’re ready to type in other apps, tap Enable keyboard for a guided setup.",
+      "The new gallery of 31 themes replaces the previous catalogue and keyboard editor."
+    ],
+    "en-CA": [
+      "Open straight to Switches and hear each sound with a tap.",
+      "Try a new theme without changing your switch. When you’re ready to type in other apps, tap Enable keyboard for a guided setup.",
+      "The new gallery of 31 themes replaces the previous catalogue and keyboard editor."
+    ],
+    "en-GB": [
+      "Open straight to Switches and hear each sound with a tap.",
+      "Try a new theme without changing your switch. When you’re ready to type in other apps, tap Enable keyboard for a guided setup.",
+      "The new gallery of 31 themes replaces the previous catalogue and keyboard editor."
+    ],
+    "es": [
+      "Ahora puedes escuchar los interruptores nada más abrir la app.",
+      "Cambia de tema y conserva el sonido que te gusta. Sigue la guía para activar el teclado en otras apps.",
+      "La nueva galería de 31 temas sustituye al catálogo y al editor de teclados anteriores."
+    ],
+    "es-MX": [
+      "Ahora al abrir la app puedes tocar cualquier interruptor para escucharlo.",
+      "Prueba otro tema sin cambiar de sonido. Cuando quieras usar tu teclado en otras apps, sigue la guía de configuración.",
+      "La nueva galería de 31 temas sustituye al catálogo y al editor de teclados anteriores."
+    ],
+    "et": [
+      "Nüüd saad lülitite heli kuulata kohe pärast rakenduse avamist.",
+      "Vaheta kujundust ja jäta lemmikheli alles. Juhend aitab klaviatuuri teistes rakendustes kasutusele võtta.",
+      "Varasema kataloogi ja klaviatuuriredaktori asemel on nüüd uus 31 kujundusega galerii."
+    ],
+    "fa": [
+      "حالا به محض باز کردن برنامه می‌توانید با لمس هر سوییچ صدای آن را بشنوید.",
+      "پوسته را عوض کنید و صدای دلخواهتان را نگه دارید. راهنما کمک می‌کند صفحه‌کلید را در برنامه‌های دیگر هم فعال کنید.",
+      "گالری جدید با ۳۱ پوسته جایگزین فهرست قبلی و ویرایشگر صفحه‌کلید شده است."
+    ],
+    "fi": [
+      "Nyt voit kuunnella kytkimiä heti, kun avaat apin.",
+      "Vaihda teemaa ja säilytä suosikkiäänesi. Ohjeiden avulla saat näppäimistön käyttöön muissakin apeissa.",
+      "Uusi 31 teeman galleria korvaa aiemman valikoiman ja näppäimistöeditorin."
+    ],
+    "fo": [
+      "Nú kanst tú trýsta á ein rofa og hoyra ljóðið, beint tá ið tú letur appina upp.",
+      "Skift evni og varðveit ljóðið, tær dámar. Vegleiðingin vísir, hvussu tú brúkar knappaborðið í øðrum appum.",
+      "Nýggja savnið við 31 evnum kemur í staðin fyri gamla yvirlitið og amboðið at broyta knappaborðið."
+    ],
+    "fr": [
+      "À l’ouverture, touchez un interrupteur pour écouter le son des touches.",
+      "Changez de thème sans changer de son. Un guide vous aide à activer le clavier dans les autres apps.",
+      "La nouvelle galerie de 31 thèmes remplace l’ancien catalogue et l’éditeur de clavier."
+    ],
+    "fr-CA": [
+      "Dès l’ouverture, touchez un commutateur pour entendre le son des touches.",
+      "Changez de thème sans perdre votre son préféré. Suivez le guide pour vous servir du clavier dans les autres apps.",
+      "La nouvelle galerie de 31 thèmes remplace l’ancien catalogue et l’éditeur de clavier."
+    ],
+    "ga": [
+      "Anois is féidir leat tapáil ar lasc chun a fhuaim a chloisteáil a luaithe a osclaíonn tú an aip.",
+      "Athraigh an téama agus coinnigh an fhuaim is fearr leat. Lean an treoir chun an méarchlár a úsáid in aipeanna eile.",
+      "Tá gailearaí nua le 31 téama tagtha in áit an tseanchatalóige agus eagarthóir an mhéarchláir."
+    ],
+    "gu-IN": [
+      "હવે ઍપ ખોલતાં જ સ્વિચ પર ટૅપ કરીને અવાજ સાંભળી શકો છો.",
+      "અવાજ બદલ્યા વિના થીમ બદલો. બીજી ઍપમાં કીબોર્ડ વાપરવા માટે સ્ક્રીન પરનાં સૂચનો અનુસરો.",
+      "જૂના કૅટલૉગ અને કીબોર્ડ એડિટરની જગ્યાએ હવે 31 થીમવાળી નવી ગૅલેરી છે."
+    ],
+    "he": [
+      "עכשיו אפשר לשמוע את צלילי המתגים מיד כשפותחים את האפליקציה.",
+      "אפשר לשנות עיצוב ולשמור על הצליל האהוב. ההדרכה עוזרת להפעיל את המקלדת באפליקציות אחרות.",
+      "הגלריה החדשה כוללת 31 ערכות עיצוב ומחליפה את הקטלוג ואת עורך המקלדת הקודמים."
+    ],
+    "hi": [
+      "अब ऐप खोलते ही किसी स्विच पर टैप करके उसकी आवाज़ सुन सकते हैं।",
+      "आवाज़ बदले बिना नई थीम आज़माएँ। दूसरे ऐप में कीबोर्ड इस्तेमाल करने के लिए स्क्रीन पर दिए गए निर्देश देखें।",
+      "पुराने कैटलॉग और कीबोर्ड एडिटर की जगह अब 31 थीम की नई गैलरी है।"
+    ],
+    "hr": [
+      "Poslušajte prekidače čim otvorite aplikaciju.",
+      "Promijenite temu i zadržite omiljeni zvuk. Vodič vam pomaže uključiti tipkovnicu u drugim aplikacijama.",
+      "Nova galerija s 31 temom zamjenjuje prijašnji katalog i uređivač tipkovnice."
+    ],
+    "hu": [
+      "Mostantól az app megnyitásakor rögtön meghallgathatod a kapcsolókat.",
+      "Válts témát a hang megváltoztatása nélkül. Az útmutató segít beállítani a billentyűzetet más appokhoz.",
+      "Az új, 31 témát tartalmazó galéria a korábbi katalógus és a billentyűzetszerkesztő helyére lép."
+    ],
+    "hy": [
+      "Այժմ հավելվածը բացելուն պես կարող եք հպվել անջատիչին և լսել դրա ձայնը։",
+      "Փոխեք թեման՝ պահպանելով ձեր սիրելի ձայնը։ Հետևեք ցուցումներին՝ ստեղնաշարն այլ հավելվածներում օգտագործելու համար։",
+      "Նախկին կատալոգին և ստեղնաշարի խմբագրին փոխարինում է 31 թեմայով նոր պատկերասրահը։"
+    ],
+    "id": [
+      "Kini kamu bisa mendengar suara sakelar begitu membuka app.",
+      "Ganti tema tanpa mengubah suara. Ikuti panduan untuk memakai papan ketik di app lain.",
+      "Galeri baru dengan 31 tema menggantikan katalog dan editor papan ketik sebelumnya."
+    ],
+    "is": [
+      "Nú geturðu hlustað á rofana um leið og þú opnar forritið.",
+      "Skiptu um þema og haltu hljóðinu sem þér líkar við. Leiðbeiningarnar hjálpa þér að nota lyklaborðið í öðrum forritum.",
+      "Nýtt safn með 31 þema kemur í stað fyrri skrár og lyklaborðsritils."
+    ],
+    "it": [
+      "Ora puoi ascoltare gli switch appena apri l’app.",
+      "Cambia tema senza cambiare suono. Segui la guida per usare la tastiera nelle altre app.",
+      "La nuova galleria di 31 temi sostituisce il catalogo e l’editor della tastiera precedenti."
+    ],
+    "ja": [
+      "アプリを開いてすぐにスイッチの音を聴き比べられるようになりました。",
+      "お気に入りの打鍵音を変えずにテーマを試せます。ほかのアプリで使うための設定も画面に沿って進められます。",
+      "従来のカタログとキーボード編集機能に代わり、31種類のテーマを集めたギャラリーが登場しました。"
+    ],
+    "ka": [
+      "ახლა აპის გახსნისთანავე შეგიძლიათ შეეხოთ გადამრთველს და მოუსმინოთ მის ხმას.",
+      "შეცვალეთ თემა და შეინარჩუნეთ საყვარელი ხმა. ინსტრუქცია სხვა აპებში კლავიატურის ჩართვაში დაგეხმარებათ.",
+      "ძველი კატალოგისა და კლავიატურის რედაქტორის ნაცვლად ახლა 31 თემის ახალი გალერეაა."
+    ],
+    "kk": [
+      "Енді қолданбаны аша сала ауыстырып қосқышты түртіп, дыбысын тыңдай аласыз.",
+      "Тақырыпты өзгертіп, өзіңізге ұнайтын дыбысты қалдырыңыз. Нұсқаулық пернетақтаны басқа қолданбаларда қосуға көмектеседі.",
+      "Бұрынғы каталог пен пернетақта өңдегішінің орнына 31 тақырыбы бар жаңа галерея келді."
+    ],
+    "kn-IN": [
+      "ಈಗ ಆ್ಯಪ್ ತೆರೆದ ತಕ್ಷಣ ಸ್ವಿಚ್ ಟ್ಯಾಪ್ ಮಾಡಿ ಧ್ವನಿ ಕೇಳಬಹುದು.",
+      "ಧ್ವನಿ ಬದಲಿಸದೆ ಥೀಮ್ ಬದಲಿಸಿ. ಇತರ ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಕೀಬೋರ್ಡ್ ಬಳಸಲು ಪರದೆಯ ಮೇಲಿನ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ.",
+      "ಹಿಂದಿನ ಕ್ಯಾಟಲಾಗ್ ಮತ್ತು ಕೀಬೋರ್ಡ್ ಎಡಿಟರ್ ಬದಲು ಈಗ 31 ಥೀಮ್‌ಗಳ ಹೊಸ ಗ್ಯಾಲರಿ ಇದೆ."
+    ],
+    "ko": [
+      "앱을 열면 스위치가 바로 보여요. 한 번 눌러 타건음을 들어 보세요.",
+      "좋아하는 소리는 그대로 두고 테마만 바꿀 수 있어요. 다른 앱에서도 쓰고 싶다면 ‘키보드 켜기’를 눌러 안내를 따라가세요.",
+      "기존 테마 목록과 키보드 편집기 대신 31가지 테마를 모은 새 갤러리가 생겼어요."
+    ],
+    "lt": [
+      "Dabar jungiklių garsus galite išgirsti vos atvėrę programėlę.",
+      "Keiskite temą ir išsaugokite mėgstamą garsą. Vadove rasite, kaip įjungti klaviatūrą kitose programėlėse.",
+      "Ankstesnį katalogą ir klaviatūros rengyklę pakeitė nauja 31 temos galerija."
+    ],
+    "lv": [
+      "Tagad vari noklausīties slēdžu skaņas, tiklīdz atver lietotni.",
+      "Maini motīvu un saglabā iecienīto skaņu. Pamācībā uzzināsi, kā ieslēgt tastatūru citās lietotnēs.",
+      "Iepriekšējo katalogu un tastatūras redaktoru aizstāj jauna galerija ar 31 motīvu."
+    ],
+    "mk": [
+      "Сега може да ги слушнете звуците на прекинувачите штом ја отворите апликацијата.",
+      "Сменете ја темата и задржете го омилениот звук. Следете ги упатствата за да ја вклучите тастатурата во други апликации.",
+      "Новата галерија со 31 тема ги заменува претходниот каталог и уредувачот на тастатурата."
+    ],
+    "ml-IN": [
+      "ഇപ്പോൾ ആപ്പ് തുറന്ന ഉടൻ സ്വിച്ചിൽ ടാപ്പ് ചെയ്ത് ശബ്ദം കേൾക്കാം.",
+      "ഇഷ്ടപ്പെട്ട ശബ്ദം നിലനിർത്തി തീം മാറ്റാം. മറ്റ് ആപ്പുകളിൽ കീബോർഡ് ഉപയോഗിക്കാൻ സ്ക്രീനിലെ നിർദേശങ്ങൾ പിന്തുടരുക.",
+      "മുമ്പത്തെ കാറ്റലോഗിനും കീബോർഡ് എഡിറ്ററിനും പകരം ഇപ്പോൾ 31 തീമുകളുള്ള പുതിയ ഗാലറിയുണ്ട്."
+    ],
+    "mn": [
+      "Одоо аппыг нээмэгцээ товчлуурын унтраалга дээр товшиж дууг нь сонсох боломжтой.",
+      "Загвараа солиод дуртай дуугаа хэвээр үлдээгээрэй. Зааврыг дагаж бусад аппад гарыг ашиглаарай.",
+      "Өмнөх каталог болон гарын засварлагчийг 31 загвар бүхий шинэ цомог орлолоо."
+    ],
+    "mr-IN": [
+      "आता ॲप उघडताच स्विचवर टॅप करून आवाज ऐकता येतो.",
+      "आवाज न बदलता थीम बदला. इतर ॲपमध्ये कीबोर्ड वापरण्यासाठी स्क्रीनवरील सूचना पाळा.",
+      "जुना कॅटलॉग आणि कीबोर्ड एडिटर यांच्या जागी आता ३१ थीमची नवी गॅलरी आहे."
+    ],
+    "ms": [
+      "Kini anda boleh mendengar bunyi suis sebaik sahaja membuka app.",
+      "Tukar tema dan kekalkan bunyi pilihan anda. Ikut panduan untuk menggunakan papan kekunci dalam app lain.",
+      "Galeri baharu dengan 31 tema menggantikan katalog dan penyunting papan kekunci sebelum ini."
+    ],
+    "mt": [
+      "Issa tista’ tisma’ l-ħoss ta’ kull swiċċ malli tiftaħ l-app.",
+      "Ibdel it-tema u żomm il-ħoss li jogħġbok. Segwi l-gwida biex tuża t-tastiera f’apps oħra.",
+      "Il-gallerija l-ġdida b’31 tema tieħu post il-katalgu ta’ qabel u l-editur tat-tastiera."
+    ],
+    "nb": [
+      "Nå kan du lytte til bryterne med én gang du åpner appen.",
+      "Bytt tema og behold lyden du liker. Veiledningen viser hvordan du bruker tastaturet i andre apper.",
+      "Det nye galleriet med 31 temaer erstatter den gamle katalogen og verktøyet for å redigere tastaturer."
+    ],
+    "nl": [
+      "Tik meteen na het openen op een schakelaar om het geluid te horen.",
+      "Wissel van thema en houd je favoriete geluid. De stappen in de app helpen je het toetsenbord ook in andere apps te gebruiken.",
+      "De nieuwe galerij met 31 thema’s vervangt de oude catalogus en de toetsenbordeditor."
+    ],
+    "nn": [
+      "No kan du lytte til brytarane med ein gong du opnar appen.",
+      "Byt tema og behald lyden du likar. Rettleiinga viser korleis du kan bruke tastaturet i andre appar.",
+      "Det nye galleriet med 31 tema erstattar den gamle katalogen og verktøyet for å redigere tastatur."
+    ],
+    "or-IN": [
+      "ଏବେ ଆପ୍ ଖୋଲିବା ମାତ୍ରେ ସ୍ୱିଚ୍‌ରେ ଟ୍ୟାପ୍ କରି ଶବ୍ଦ ଶୁଣନ୍ତୁ।",
+      "ଶବ୍ଦ ନ ବଦଳାଇ ଥିମ୍ ବଦଳାନ୍ତୁ। ଅନ୍ୟ ଆପ୍‌ରେ କୀବୋର୍ଡ ବ୍ୟବହାର ପାଇଁ ପରଦାରେ ଥିବା ନିର୍ଦ୍ଦେଶ ଦେଖନ୍ତୁ।",
+      "ପୁରୁଣା କ୍ୟାଟାଲଗ୍ ଓ କୀବୋର୍ଡ ଏଡିଟର୍ ବଦଳରେ ଏବେ ୩୧ଟି ଥିମ୍‌ର ନୂଆ ଗ୍ୟାଲେରି ଅଛି।"
+    ],
+    "pa-IN": [
+      "ਹੁਣ ਐਪ ਖੋਲ੍ਹਦੇ ਹੀ ਸਵਿੱਚ ਉੱਤੇ ਟੈਪ ਕਰਕੇ ਆਵਾਜ਼ ਸੁਣ ਸਕਦੇ ਹੋ।",
+      "ਆਵਾਜ਼ ਬਦਲੇ ਬਿਨਾਂ ਥੀਮ ਬਦਲੋ। ਹੋਰ ਐਪਾਂ ਵਿੱਚ ਕੀਬੋਰਡ ਵਰਤਣ ਲਈ ਸਕ੍ਰੀਨ ਉੱਤੇ ਦਿੱਤੀਆਂ ਹਿਦਾਇਤਾਂ ਵੇਖੋ।",
+      "ਪੁਰਾਣੇ ਕੈਟਾਲਾਗ ਅਤੇ ਕੀਬੋਰਡ ਐਡੀਟਰ ਦੀ ਥਾਂ ਹੁਣ 31 ਥੀਮਾਂ ਵਾਲੀ ਨਵੀਂ ਗੈਲਰੀ ਹੈ।"
+    ],
+    "pl": [
+      "Teraz możesz posłuchać przełączników od razu po otwarciu aplikacji.",
+      "Zmieniaj motywy bez zmiany dźwięku. Wskazówki pomogą Ci włączyć klawiaturę w innych aplikacjach.",
+      "Nowa galeria 31 motywów zastępuje poprzedni katalog i edytor klawiatury."
+    ],
+    "pt": [
+      "Agora é só abrir o app e tocar nos switches para ouvir cada som.",
+      "Troque de tema sem mudar o som. Quando quiser usar o teclado em outros apps, siga o passo a passo de configuração.",
+      "A nova galeria com 31 temas substitui o catálogo e o editor de teclado anteriores."
+    ],
+    "pt-PT": [
+      "Ao abrir a aplicação, toque nos interruptores para ouvir os sons.",
+      "Mude de tema sem perder o seu som preferido. Siga o guia para usar o teclado noutras aplicações.",
+      "A nova galeria com 31 temas substitui o catálogo e o editor de teclado anteriores."
+    ],
+    "ro": [
+      "Poți asculta sunetele imediat ce deschizi aplicația.",
+      "Schimbă tema și păstrează sunetul preferat. Urmează ghidul pentru a activa tastatura în alte aplicații.",
+      "Noua galerie cu 31 de teme înlocuiește catalogul și editorul de tastatură de până acum."
+    ],
+    "ru": [
+      "Теперь при запуске можно сразу послушать звуки переключателей.",
+      "Меняйте тему, сохраняя любимый звук. Подсказки помогут включить клавиатуру в других приложениях.",
+      "Вместо прежнего каталога и редактора клавиатуры теперь доступна галерея из 31 темы."
+    ],
+    "se": [
+      "Dál sáhtát gullat boalu jiena dalán go rabat áppa ja deattát boalu.",
+      "Molssut fáttá ja bisut jiena mii dutnje liiko. Rávvagat čájehit movt geavahat boallobeavddi eará áppain.",
+      "Ođđa galleriija mas leat 31 fáttá boahtá ovddeš kataloga ja boallobeavdeeditor sággi."
+    ],
+    "sk": [
+      "Spínače si teraz môžete vypočuť hneď po otvorení apky.",
+      "Zmeňte motív bez zmeny zvuku. Sprievodca vám pomôže zapnúť klávesnicu v iných apkách.",
+      "Nová galéria s 31 motívmi nahrádza pôvodný katalóg a editor klávesnice."
+    ],
+    "sl": [
+      "Zvok stikal lahko poslušate takoj, ko odprete aplikacijo.",
+      "Zamenjajte temo in ohranite izbrani zvok. Navodila vam pomagajo vklopiti tipkovnico v drugih aplikacijah.",
+      "Nova galerija z 31 temami nadomešča prejšnji katalog in urejevalnik tipkovnice."
+    ],
+    "sq": [
+      "Tani mund të dëgjosh tingullin e çdo çelësi sapo të hapësh aplikacionin.",
+      "Ndrysho temën pa ndryshuar tingullin. Ndiq udhëzimet për të përdorur tastierën në aplikacione të tjera.",
+      "Galeria e re me 31 tema zëvendëson katalogun e mëparshëm dhe redaktuesin e tastierës."
+    ],
+    "sr": [
+      "Сада можете да чујете звук прекидача чим отворите апликацију.",
+      "Промените тему и задржите омиљени звук. Упутство вам помаже да укључите тастатуру у другим апликацијама.",
+      "Нова галерија са 31 темом замењује претходни каталог и уређивач тастатуре."
+    ],
+    "sv": [
+      "Nu kan du lyssna på brytarna direkt när du öppnar appen.",
+      "Byt tema och behåll ditt favoritljud. Följ guiden för att använda tangentbordet i andra appar.",
+      "Det nya galleriet med 31 teman ersätter den tidigare katalogen och tangentbordsredigeraren."
+    ],
+    "sw": [
+      "Sasa unaweza kugusa swichi na kusikiliza sauti yake mara tu unapofungua programu.",
+      "Badilisha mandhari bila kubadilisha sauti unayopenda. Fuata mwongozo ili kutumia kibodi katika programu nyingine.",
+      "Matunzio mapya yenye mandhari 31 yamechukua nafasi ya katalogi ya awali na kihariri cha kibodi."
+    ],
+    "ta-IN": [
+      "செயலியைத் திறந்தவுடன் சுவிட்சைத் தட்டி ஒலியைக் கேட்கலாம்.",
+      "ஒலியை மாற்றாமல் தோற்றத்தை மாற்றலாம். பிற செயலிகளில் விசைப்பலகையைப் பயன்படுத்தத் திரையில் உள்ள வழிமுறைகளைப் பின்பற்றவும்.",
+      "பழைய பட்டியல் மற்றும் விசைப்பலகைத் திருத்திக்குப் பதிலாக இப்போது 31 தீம்கள் கொண்ட புதிய தொகுப்பு உள்ளது."
+    ],
+    "te-IN": [
+      "ఇప్పుడు యాప్ తెరవగానే స్విచ్‌పై నొక్కి శబ్దాన్ని వినవచ్చు.",
+      "నచ్చిన శబ్దాన్ని ఉంచి థీమ్ మార్చండి. ఇతర యాప్‌లలో కీబోర్డ్ వాడేందుకు తెరపై సూచనలు అనుసరించండి.",
+      "పాత కేటలాగ్, కీబోర్డ్ ఎడిటర్ స్థానంలో ఇప్పుడు 31 థీమ్‌లతో కొత్త గ్యాలరీ ఉంది."
+    ],
+    "th": [
+      "เปิดแอปแล้วแตะฟังเสียงสวิตช์ได้ทันที",
+      "เปลี่ยนธีมโดยคงเสียงที่ชอบไว้ ทำตามคำแนะนำเพื่อใช้แป้นพิมพ์ในแอปอื่น",
+      "แกลเลอรีใหม่ที่มี 31 ธีมมาแทนแค็ตตาล็อกและเครื่องมือแก้ไขแป้นพิมพ์เดิม"
+    ],
+    "tr": [
+      "Uygulamayı açar açmaz anahtarların seslerini dinleyebilirsiniz.",
+      "Sesi değiştirmeden yeni bir tema deneyin. Klavyeyi başka uygulamalarda kullanmak için kurulum adımlarını izleyin.",
+      "Önceki kataloğun ve klavye düzenleyicisinin yerini 31 temalı yeni galeri aldı."
+    ],
+    "uk": [
+      "Тепер звуки перемикачів можна слухати одразу після запуску програми.",
+      "Змінюйте тему, зберігаючи улюблений звук. Підказки допоможуть увімкнути клавіатуру в інших програмах.",
+      "Замість попереднього каталогу й редактора клавіатури тепер є галерея з 31 темою."
+    ],
+    "ur-PK": [
+      "اب ایپ کھولتے ہی کسی بھی سوئچ کو چھو کر اس کی آواز سن سکتے ہیں۔",
+      "آواز بدلے بغیر تھیم بدلیں۔ دوسری ایپس میں کی بورڈ استعمال کرنے کے لیے اسکرین پر دی گئی ہدایات دیکھیں۔",
+      "پرانے کیٹلاگ اور کی بورڈ ایڈیٹر کی جگہ اب ۳۱ تھیم کی نئی گیلری ہے۔"
+    ],
+    "uz": [
+      "Endi ilovani ochishingiz bilan tugma mexanizmini bosib, ovozini eshitishingiz mumkin.",
+      "Mavzuni almashtirib, yoqqan ovozni saqlab qoling. Klaviaturani boshqa ilovalarda ishlatish uchun koʻrsatmalarga amal qiling.",
+      "Avvalgi katalog va klaviatura muharriri oʻrniga 31 mavzudan iborat yangi galereya qoʻshildi."
+    ],
+    "vi": [
+      "Giờ bạn có thể nghe thử các công tắc ngay khi mở ứng dụng.",
+      "Đổi giao diện mà không đổi tiếng gõ. Làm theo hướng dẫn để dùng bàn phím trong các ứng dụng khác.",
+      "Bộ sưu tập mới gồm 31 giao diện thay thế danh mục và trình chỉnh sửa bàn phím trước đây."
+    ],
+    "zh-Hans": [
+      "打开 App 直接进入轴体页面，轻点就能试听。",
+      "更换主题时可以保留喜欢的按键音。想在其他 App 中使用键盘时，跟着设置指引操作即可。",
+      "新版图库收录了 31 款主题，取代了原来的主题目录和键盘编辑器。"
+    ],
+    "zh-Hant": [
+      "打開 App 就能直接點選軸體，試聽不同的打字聲。",
+      "換主題時可以保留喜歡的聲音。想在其他 App 使用鍵盤時，跟著畫面指引設定就好。",
+      "全新主題庫收錄 31 款主題，取代先前的主題目錄和鍵盤編輯器。"
+    ]
+  }
+}

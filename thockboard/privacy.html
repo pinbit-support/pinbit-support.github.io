@@ -21,16 +21,16 @@
 <body><main>
 <p class="lang"><a href="privacy-ko.html" hreflang="ko" lang="ko">한국어</a></p>
 <h1>Thockboard — Privacy Policy</h1>
-<p><em>Last updated: 26 December 2026</em></p>
+<p><em>Last updated: 1 January 2027</em></p>
 <p>Thockboard is a keyboard for iPhone and Android. Its companion app lets you choose how your keys look, sound and feel. This policy explains what happens to your information when you use them.</p>
-<p><strong>The short version:</strong> Thockboard never sends what you type off your device. The keyboard itself never connects to the internet. The app sends anonymous usage counts so we can see what works and fix what doesn't. These are tied to a random code, never to your name, email, Apple ID or Google account. There are no accounts and no ads in Thockboard. From version 2.0, nothing goes to Meta and we don't track you across other apps or websites. Some earlier iPhone versions told Meta about a few events to measure our ads (below); updating the app stops that.</p>
+<p><strong>The short version:</strong> Thockboard never sends what you type off your device. The keyboard itself never connects to the internet and never shows ads. The app sends anonymous usage counts so we can see what works and fix what doesn't. On iPhone, from version 2.1, our server also keeps your gems and your best game scores, and you can choose to watch ads from Google to earn more. Your usage counts and your gems are kept under random codes, never your name, email, Apple ID or Google account, and there is nothing to sign up for. From version 2.0, nothing goes to Meta and we don't track you across other apps or websites. Some earlier iPhone versions told Meta about a few events to measure our ads (below); updating the app stops that.</p>
 
 <h2>What stays on your iPhone</h2>
 <ul>
 <li><strong>What you type.</strong> The keyboard never sends, stores or shows us your typing.</li>
 <li><strong>Learned words.</strong> To suggest and correct words, the keyboard learns the words you use. They stay on your iPhone, are kept out of iCloud and computer backups, and you can delete them in Settings › Reset keyboard dictionary.</li>
 <li><strong>Your contacts' names.</strong> Like other keyboards, iOS can give the keyboard your contacts' names so it doesn't correct them. These are used on the phone, in memory only, and never stored or sent.</li>
-<li><strong>Your boards, photos and settings.</strong> The boards you build, any photo you put behind your keys and your settings are kept in the app on your iPhone.</li>
+<li><strong>Your boards, photos and settings.</strong> The boards you build, any photo you put behind your keys and your settings are kept in the app on your iPhone. Only a keyboard you put up for sale leaves it (see <a href="#market">The keyboard market</a>).</li>
 </ul>
 
 <h2>Full Access</h2>
@@ -55,19 +55,69 @@
 </ul>
 
 <h2>Usage counts the app sends</h2>
-<p>When you use the app, it sends events such as "opened the app", "tried a theme", "saved a board", "saw the offer" or "started a free trial", together with:</p>
+<p>When you use the app, it sends events such as "opened the app", "tried a theme", "saved a board", "saw the offer", "started a free trial" or "bought a gem pack", together with:</p>
 <ul>
 <li>a random install code made on your iPhone the first time the app opens (it's new if you reinstall, and it isn't linked to your name, email, Apple ID or any advertising identifier)</li>
 <li>your iPhone's model and iOS version, the app's version, and your App Store country</li>
 <li>whether you have Pro and which plan, how many boards you've saved, and whether the keyboard is set up</li>
 <li>the keyboard's daily counts described above</li>
+<li>on iPhone, from version 2.1, what you do in Thockland: gems you get and spend, capsules you open, games you play and their scores, whether you look at, buy or sell something in the market, and what kinds of parts are on a keyboard you make. Never your gem ID, your maker name, or whose keyboard it was</li>
 <li>basic error reports if the app or keyboard crashes or freezes (the kind of problem and where in our code, never your content)</li>
 </ul>
 <p>These go to <strong>PostHog</strong>, our analytics service, hosted in the European Union. PostHog doesn't keep your IP address and doesn't look up your location. We use the counts only to improve Thockboard: to see where people get stuck, which designs people love and whether the keyboard works well on each kind of iPhone. We keep them for up to 7 years.</p>
 <p>The app also downloads two small files from our website (pinbit-support.github.io, hosted by GitHub): a settings file that turns tests of new screens on or off and can ask you to update the app, and the list of themes in the shop. Nothing about you is sent with them. As with any web request, GitHub sees your IP address when it serves them.</p>
 
+<h2 id="gems">Gems (iPhone, from version 2.1)</h2>
+<p>Gems are Thockboard's own currency. You get them by checking in each day, playing games, inviting friends, watching ads, selling keyboards you made or buying them. Our server keeps count, so your gems are safe and nobody can cheat. Your record starts the first time you open a version with gems. It holds:</p>
+<ul>
+<li>a random gem ID made on your iPhone, and a scrambled copy of the secret key that proves it's yours</li>
+<li>your balance, and each time gems were added or taken away: when, how many and what for (for an ad, Google's number for it; for an invite, your friend's gem ID)</li>
+<li>the days you checked in, and how many ads you watched for gems</li>
+<li>your gacha coupons, and which keyboards you've won from capsules and when</li>
+<li>your best score in each game of the Arcade, and when you got it</li>
+<li>the public half of a key your iPhone makes for the app, and how often it was used (below)</li>
+<li>your invite code and, if you used a friend's code, the gem ID it belongs to</li>
+<li>if you ask to be told when a friend joins, the address Apple gives your iPhone for notifications, and whether to write to you in English or Korean</li>
+<li>whether you have typed with Thockboard yet (only yes or no, so that an invite can pay), and when you first had the app</li>
+<li>for gems you buy, and for the gift that comes with Pro for life, Apple's number for that purchase</li>
+<li>that you use an iPhone, and whether it was new to us</li>
+</ul>
+<p>The app also tells our server your time zone, so your day starts at your own midnight. Our server never gets what you type. We don't combine this record with your usage counts. If one person is paid for an unusual number of invites in a day, we get a private Telegram message with their gem ID.</p>
+<p><strong>Where it's kept.</strong> On <strong>Cloudflare</strong>, a US company that runs our server for us. It keeps the record in Asia, and may handle the connection itself in other countries. Cloudflare sees your IP address when the app contacts our server and keeps technical logs, which can include it, for up to 7 days. Our server also uses the IP address to limit how many new records can start from one place at once.</p>
+<p><strong>If you delete the app.</strong> Your gem ID and its secret key stay in your iPhone's Keychain, so your gems are still yours when you come back. If you use iCloud Keychain, Apple also brings them, encrypted, to your other devices, so you have the same gems there.</p>
+<p><strong>Checking that a phone is real.</strong> To stop made-up phones, the app asks <strong>Apple</strong> for a one-time code and our server shows it to Apple. Apple tells us only that it came from a real iPhone with one of our apps, whether that iPhone has had our gems before, and the month that was noted. It doesn't tell us who you are or which iPhone it is. Apple keeps that note for us even if the iPhone is erased.</p>
+<p><strong>Checking that it's our app.</strong> So nobody can send made-up scores or check-ins, the app makes a key inside your iPhone that can't leave it. Apple tells us once that this key belongs to our app on a real iPhone, and from then on the app signs your check-ins, invites and game scores with it. We keep only the public half, which can check a signature but not make one. Apple doesn't tell us who you are.</p>
+<p><strong>Inviting friends.</strong> You choose who gets your code and how you send it. We don't see your contacts, your message or who you sent it to. We don't tell either of you who the other is. Your gems go up once a friend who used your code has typed with Thockboard, so you can tell that someone did.</p>
+<p><strong>How long.</strong> We keep your gem record for as long as Thockboard has gems, so it's there when you come back, or until you delete it in Settings.</p>
+
+<h2 id="market">The keyboard market (iPhone, from version 2.1)</h2>
+<p>In Clover's Market people sell keyboards they made to each other for gems. The first time you open it, make a keyboard or score in a game, our server gives you a made-up name, such as "Keymaker 4821", and a random maker ID. You can change the name on your stand in the market. It's kept with your gem record, together with the keyboards you bought, liked or reported.</p>
+<p><strong>If you sell a keyboard, other people can see it.</strong> Everyone who opens the market sees its name and picture, your maker name and little face, the month you started, and how often it was liked and sold. Whoever buys it gets a copy with the pictures you drew or added. Your gem ID is never shown. Don't put your real name, or a photo of someone who hasn't agreed, on a keyboard you sell.</p>
+<p><strong>Checking.</strong> Before a keyboard goes on sale, a program on our server at Cloudflare looks at its pictures and name, and at any new maker name, to keep out famous characters, photos of real people, contact details and anything rude, sexual, violent or hateful. It looks at every picture a buyer would get. It doesn't keep them. When three people report a keyboard it comes down with its pictures, and we get a private Telegram message with its name and number. That message stays with us.</p>
+<p><strong>Taking it back.</strong> You can stop selling a keyboard at any time. People who already bought it keep their copy. If you delete your account, your maker name, your keyboards and their pictures are deleted from our server too, the pictures usually within an hour and at most within a day. Copies people bought stay on their phones.</p>
+<h2 id="arcade">The Arcade (iPhone, from version 2.1)</h2>
+<p>The Arcade has four small games. Each has a leaderboard, and there's one for all four together. When a game ends or you reach a goal in it, the app sends our server which game it was, your score and how long you played, never how you moved or what you typed. We keep only your best score in each game.</p>
+<p><strong>Other people can see it.</strong> A leaderboard shows the best 50 players, and to each person those just ahead of them and just behind: the name you have in the market, its colour and the score. Your gem ID is never shown. Don't use your real name.</p>
+<p><strong>Coming off a leaderboard.</strong> Email us and we'll take your scores off. Deleting your gem record does it too. We also take off scores that were made up.</p>
+
+<h2 id="ads">Ads you choose to watch (iPhone, from version 2.1)</h2>
+<p>You see an ad only when you tap Watch an ad to earn gems. There are none anywhere else in the app, and never any in the keyboard. Until you tap it for the first time, the ad software doesn't start and sends nothing. So that you don't have to wait, the app gets the next ad ready while one plays, and for two weeks after that when you open the Gem Pond. If you don't watch another in those two weeks, it stops.</p>
+<p>The ads come from <strong>Google AdMob</strong>. When you tap Watch an ad, and when the next one is made ready, Google gets:</p>
+<ul>
+<li>your IP address, which gives a rough idea of where you are</li>
+<li>an identifier for your iPhone that works only in our apps. It isn't your iPhone's advertising identifier: that needs your permission to track you, and we never ask for it</li>
+<li>your iPhone's model, iOS version and similar details</li>
+<li>which ads you saw and whether you watched or tapped them</li>
+<li>how well its ad software ran, including crashes</li>
+</ul>
+<p>We ask Google only for <strong>non-personalized ads</strong>. They are picked by things like the app you're in and roughly where you are, not by what you've done before. Google still uses the identifier to limit how often you see the same ad and to count ads. When you finish an ad, Google tells our server your gem ID and your time zone, which the app gave it, so your gems arrive on the right day. Google never gets what you type, your boards or your photos.</p>
+<p>In the United Kingdom, Switzerland, Norway, Iceland and Liechtenstein, Google's form asks for your choice before your first ad. You can change your answer at any time in Settings › Ad privacy choices.</p>
+<p>Google and the companies it works with use what they get under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>; see also <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. If something is wrong with an ad, tap Report an ad in Settings, which is there once you've seen one. It opens an email to us.</p>
+
 <h2>Purchases</h2>
-<p>Thockboard Pro is sold through the <strong>Apple App Store</strong>; we never see your payment details. We use <strong>RevenueCat</strong> (in the United States) to keep a record of purchases under your random install code, such as which plan, when it started, renewed or ended, and the price in your currency. RevenueCat also tells us whether an install came from an Apple Search Ads campaign, using Apple's own privacy-preserving attribution; this needs no tracking permission and identifies no one. Apple's privacy policy covers its part.</p>
+<p>Thockboard Pro and gem packs are sold through the <strong>Apple App Store</strong>; we never see your payment details. We use <strong>RevenueCat</strong> (in the United States) to keep a record of purchases under your random install code, such as which plan or pack, when it was bought, renewed or ended, and the price in your currency. RevenueCat also tells us whether an install came from an Apple Search Ads campaign, using Apple's own privacy-preserving attribution; this needs no tracking permission and identifies no one. Apple's privacy policy covers its part.</p>
+<p>When you buy a gem pack, our server asks Apple about that purchase by its number before it adds the gems. The app gives Apple your gem ID with the purchase, so the gems reach whoever bought them, even when two iPhones share one Apple account. Apple keeps it with the purchase, and RevenueCat gets it in the same record. If Apple refunds it, the gems from it are taken back, and so is what makers in the market were paid from them.</p>
+<p>Apple also tells us about purchases, free trials, renewals, cancellations and refunds through our alert service, which runs on Cloudflare. It passes them on to RevenueCat and keeps a list of them for up to 400 days: the app, what happened, the product, price and country. For sales, renewals and refunds it also sends us a private Telegram message. The message and the list have no purchase number, gem ID, install code, contact or payment details. For a gem pack, it also keeps Apple's number for the purchase until the gems have arrived, for 30 days at most. If they don't arrive, it sends us that number with the pack, price and country in a private Telegram message, so we can look into it.</p>
 
 <h2>Versions before 2.0: measuring our ads (Meta)</h2>
 <p>From version 2.0, Thockboard has no Meta software: nothing goes to Meta, and your iPhone doesn't ask about tracking. The rest of this section is about versions before 2.0. To see which of our Instagram and Facebook ads bring people who keep using Thockboard, some of those versions include Meta's software (the Facebook SDK) and tell <strong>Meta</strong> when:</p>
@@ -93,7 +143,8 @@
 <li>The reminder before a free trial ends, if you allow notifications.</li>
 <li>One reminder around your third day if a board you saved with Pro parts is still waiting. It makes no sound. If you haven't answered the notifications question yet, iOS puts it quietly in Notification Center. If you've turned notifications off, it isn't sent.</li>
 <li>Notices when new themes come out, only if you tap Notify me.</li>
-<li>All are scheduled on your iPhone.</li>
+<li>From version 2.1, a notice when a friend you invited joins, only if you say yes after sending an invite. Our server sends it through Apple. It doesn't say who the friend is. If you turn notifications off, your iPhone's address is removed from our server the next time you open the app.</li>
+<li>All the others are scheduled on your iPhone.</li>
 </ul>
 </li>
 <li><strong>Photos and camera:</strong> only when you choose a photo or take one to put behind your keys, or save a picture of your board. Thockboard sees only that photo.</li>
@@ -101,16 +152,19 @@
 
 <h2>Your choices and rights</h2>
 <ul>
-<li>Uninstalling Thockboard deletes everything it stored on your iPhone, including the install code, and nothing more is sent to PostHog, RevenueCat or Meta.</li>
+<li>Uninstalling Thockboard deletes everything it stored on your iPhone, including the install code, except the gem ID in your Keychain (see Gems). Nothing more is sent to PostHog, RevenueCat, our server, Google or Meta.</li>
+<li>To delete your gem record on iPhone, tap <strong>Delete my account</strong> at the bottom of the app's Settings (from version 2.1). You can also email us to delete it, or for a copy of it: send your invite code, which the mailbox at the Gem Pond shows. Deleting it removes your gems for good, including any you bought, along with your game scores, your maker name and the keyboards you sell. It can't be undone. Backup copies are gone within 30 days. The app then forgets your gem ID, and a new, empty record with a new one starts only if you go back to the pond, the market, the capsules or the Arcade. Keyboards already on your iPhone stay there. Deleting it doesn't cancel a subscription, and the record of your purchases at Apple and RevenueCat stays, as a record of sales. A few things stay: the note Apple keeps for your iPhone, so the new record doesn't get the welcome gems again; your gem ID in the records of friends you invited or who invited you; Apple's number for each gem pack you bought and for Lifetime if its gems were added, and the list of market keyboards you bought, all with nothing on our server that says whose they were, so a purchase can't be used twice and a refund still works; the technical logs, for up to 7 days; and the Telegram message, if there was one about your invites.</li>
 <li>To ask us to delete the usage counts and purchase records tied to your install code, or for a copy of them, or to object to their use, email us. We may need the install code to find them; we can tell you how to look it up.</li>
+<li>Ads: you never have to watch one. Where Google's form asks for your choice, you can change it in Settings › Ad privacy choices.</li>
 <li>Tracking: turn it off at any time in Settings › Privacy &amp; Security › Tracking. This matters only in versions before 2.0, where it stops the advertising identifier but not the other events above. Updating stops both.</li>
+<li>What Google already holds: we can't delete it for you, but email us and we'll show you how to ask Google.</li>
 <li>What Meta already holds: we don't know who you are, so we can't look it up for you. In Facebook or Instagram you can stop Meta using activity that apps like ours send it to choose your ads (Accounts Center › Your information and permissions › Activity from other businesses), or ask Meta through its privacy policy. Email us and we'll help.</li>
 <li>Depending on where you live (for example the UK, Switzerland, Korea or Japan), you may have further rights under data protection law, including to complain to your data protection authority (in the UK, the Information Commissioner's Office).</li>
 </ul>
-<p>We process the usage counts because we have a legitimate interest in keeping Thockboard working well and improving it, and purchase records to provide what you bought. We don't sell your information, and from version 2.0 we don't track you across other companies' apps and websites. Versions before 2.0 share the events above with Meta to measure our advertising, except in the countries named above, and the advertising identifier only with your permission.</p>
+<p>We process the usage counts because we have a legitimate interest in keeping Thockboard working well and improving it, and purchase and gem records to give you what you bought or earned. We check phones, invites, ads and game scores because we have a legitimate interest in stopping cheating. Where the law asks for your consent to ads, Google's form asks you first. We don't sell your information, and from version 2.0 we don't track you across other companies' apps and websites. Versions before 2.0 share the events above with Meta to measure our advertising, except in the countries named above, and the advertising identifier only with your permission.</p>
 
 <h2>Where your information goes</h2>
-<p>PostHog stores the usage counts in the EU, and RevenueCat stores purchase records in the US. Both act on our instructions under data processing terms that protect your information to the standard of this policy, including when it crosses borders. Meta (Meta Platforms, Inc. in the US) receives the ad events described above, from versions before 2.0 only, under its own terms and may process them in the US and other countries.</p>
+<p>PostHog stores the usage counts in the EU, and RevenueCat stores purchase records in the US. Cloudflare, a US company, keeps gem records, game scores and the market in Asia and the list of purchase notices. All three act on our instructions under data processing terms that protect your information to the standard of this policy, including when it crosses borders. Meta (Meta Platforms, Inc. in the US) receives the ad events described above, from versions before 2.0 only, under its own terms and may process them in the US and other countries. Our private alerts go through Telegram. Google (Google LLC in the US) gets the ad information described above when you choose to watch an ad, and Apple checks your iPhone and handles purchases; each does so under its own terms and in the countries where it works.</p>
 
 <h2>Children</h2>
 <p>Thockboard is not directed at children under 13, and we do not knowingly collect information from them.</p>
@@ -121,6 +175,6 @@
 <h2>Contact</h2>
 <p>Questions about this policy or your information: <strong>pinbit.support@gmail.com</strong></p>
 <p>When you email us, we get your email address and what you write. We use them only to answer you, and delete the email within 1 year after your question is resolved.</p>
-<p>An email you send from the app's "Contact support" includes the app's version and build, your iPhone's model and iOS version, your App Store country, and whether you have Pro and which plan. You see these details before you send and can remove them. We use them only to answer you.</p>
+<p>An email you send from the app's "Contact support", "Request a feature" or "Report an ad" includes the app's version and build, your iPhone's model and iOS version, your App Store country, and whether you have Pro and which plan; a report about an ad also has when you saw it. You see these details before you send and can remove them. We use them only to answer you.</p>
 </main></body>
 </html>
